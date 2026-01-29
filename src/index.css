@@ -11,3 +11,157 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+input {
+  width: 91%;
+  /* min-height: 60px; */
+  padding: 8px;
+  resize: none;
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid rgb(209, 213, 219);
+  outline: none;
+  background: rgb(249, 250, 251);
+  /* height: 76px; */
+}
+
+textarea {
+  width: 91%;
+  min-height: 40px;
+  padding: 8px;
+  resize: none;
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid rgb(209, 213, 219);
+  outline: none;
+  background: rgb(249, 250, 251);
+}
+
+select {
+  border: 1px solid rgb(209, 213, 219);
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 12px;
+  background: rgb(249, 250, 251);
+  width: 100px;
+  cursor: pointer;
+}
+
+.bg-primary {
+  background: linear-gradient(135deg, rgb(99, 102, 241), rgb(139, 92, 246));
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, rgb(99, 102, 241), rgb(139, 92, 246));
+  outline: none;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #fff;
+}
+.react-flow__edge-path, .react-flow__connection-path {
+  stroke: #0000ff !important;
+}
+.btn-section-wrap {
+  display: flex;
+  justify-content: center;
+}
+/* popup css */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-modal.fancy {
+  width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff, #f3f6ff);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  animation: popupZoom 0.4s ease;
+  text-align: center;
+}
+
+.popup-header h2 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.popup-body {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.result-card {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 12px;
+  padding: 15px 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.result-card:hover {
+  transform: translateY(-4px);
+}
+
+.result-card span {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.result-card b {
+  font-size: 18px;
+  color: #111;
+}
+
+.yes {
+  color: #22c55e;
+}
+
+.no {
+  color: #ef4444;
+}
+
+.fancy-btn {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fancy-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(255, 75, 43, 0.4);
+}
+
+@keyframes popupZoom {
+  from {
+    transform: scale(0.7) translateY(40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}

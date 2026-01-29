@@ -13,6 +13,10 @@ export const PipelineToolbar = () => {
                 <DraggableNode type='text' label='Text' />
                 <DraggableNode  type='note' label='notes'/>
                 <DraggableNode  type='timer' label='timer'/>
+                <DraggableNode  type='database' label='database'/>
+                <DraggableNode  type='api' label='api'/>
+                <DraggableNode  type='email' label='email'/>
+               
                 
             </div>
         </div>

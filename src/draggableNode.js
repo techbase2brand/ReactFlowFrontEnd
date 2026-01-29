@@ -26,7 +26,7 @@ export const DraggableNode = ({ type, label }) => {
         }} 
         draggable
       >
-          <span style={{ color: '#fff' }}>{label}</span>
+          <span style={{ color: '#fff',textTransform : 'capitalize' }}>{label}</span>
       </div>
     );
   };

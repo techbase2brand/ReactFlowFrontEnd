@@ -16,32 +16,95 @@ export const OutputNode = ({ id, data }) => {
   };
 
   return (
-    <div style={{width: 200, height: 80, border: '1px solid black'}}>
+    <div
+      style={{
+        width: 220,
+        border: "1px solid #e5e7eb",
+        borderRadius: 10,
+        background: "#ffffff",
+        fontSize: 13,
+        boxShadow: "0 4px 10px rgba(0,0,0,0.08)",
+        fontFamily: "Inter, sans-serif",
+      }}
+    >
+      <div
+      className='bg-primary'
+        style={{
+          padding: "6px 10px",
+          color: "#fff",
+          borderTopLeftRadius: 10,
+          borderTopRightRadius: 10,
+          fontWeight: 600,
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          fontSize: 13,
+        }}
+      >
+        <span>Output</span>
+        <span style={{ opacity: 0.9 }}>📤</span>
+      </div>
+
       <Handle
         type="target"
         position={Position.Left}
         id={`${id}-value`}
+        style={{
+          width: 10,
+          height: 10,
+          background: "#22c55e",
+          borderRadius: "50%",
+          border: "2px solid white",
+        }}
       />
-      <div>
-        <span>Output</span>
-      </div>
-      <div>
-        <label>
-          Name:
-          <input 
-            type="text" 
-            value={currName} 
-            onChange={handleNameChange} 
+
+      <div style={{ padding: 10 }}>
+        <div style={{ marginBottom: 10 }}>
+          <span style={{ fontSize: 12, color: "#6b7280" }}>Name</span>
+          <input
+            type="text"
+            value={currName}
+            onChange={handleNameChange}
+            placeholder="Output name"
+            style={{
+              width: "91%",
+              padding: "6px 8px",
+              border: "1px solid #d1d5db",
+              borderRadius: 6,
+              marginTop: 4,
+              fontSize: 12,
+              outline: "none",
+            }}
           />
-        </label>
-        <label>
-          Type:
-          <select value={outputType} onChange={handleTypeChange}>
+        </div>
+
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+          }}
+        >
+          <span style={{ fontSize: 12, color: "#6b7280" }}>Type</span>
+          <select
+            value={outputType}
+            onChange={handleTypeChange}
+            style={{
+              border: "1px solid #d1d5db",
+              borderRadius: 6,
+              padding: "4px 6px",
+              fontSize: 12,
+              background: "#f9fafb",
+              width: "100px",
+              cursor: "pointer",
+            }}
+          >
             <option value="Text">Text</option>
             <option value="File">Image</option>
           </select>
-        </label>
+        </div>
       </div>
     </div>
+
   );
 }
